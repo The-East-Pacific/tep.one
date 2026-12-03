@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-02T01:39:48.371Z",
+  "updated": "2026-12-03T01:09:26.998Z",
   "source": "https://forum.theeastpacific.com/latest.rss",
   "items": [
+    {
+      "title": "[PROPOSAL] Commend Fujai",
+      "url": "https://forum.theeastpacific.com/t/proposal-commend-fujai/20268",
+      "author": "Bai_Lung",
+      "date": "2026-12-02"
+    },
     {
       "title": "[RECONFIRMATIONS] Arbiter Reconfirmations (December 2026)",
       "url": "https://forum.theeastpacific.com/t/reconfirmations-arbiter-reconfirmations-december-2026/20264",
@@ -55,12 +61,6 @@
       "url": "https://forum.theeastpacific.com/t/roll-call-november-2026-roll-call/20212",
       "author": "Ladona",
       "date": "2026-11-15"
-    },
-    {
-      "title": "Welcome wasatch",
-      "url": "https://forum.theeastpacific.com/t/welcome-wasatch/20211",
-      "author": "wasatch",
-      "date": "2026-11-14"
     }
   ]
 }
