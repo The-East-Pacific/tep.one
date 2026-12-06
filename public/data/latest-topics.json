@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-06T14:45:30.389Z",
+  "updated": "2026-12-06T20:03:22.302Z",
   "source": "https://forum.theeastpacific.com/latest.rss",
   "items": [
+    {
+      "title": "Welcome to the Conclave (Reboot)",
+      "url": "https://forum.theeastpacific.com/t/welcome-to-the-conclave-reboot/20283",
+      "author": "A_mean_old_man",
+      "date": "2026-12-06"
+    },
     {
       "title": "[PROPOSAL] Commend Fujai (2ND proposal)",
       "url": "https://forum.theeastpacific.com/t/proposal-commend-fujai-2nd-proposal/20281",
@@ -55,12 +61,6 @@
       "url": "https://forum.theeastpacific.com/t/passed-the-bloody-twenty-sevenths/20230",
       "author": "Bai_Lung",
       "date": "2026-11-23"
-    },
-    {
-      "title": "[PASSED] Repeal: “Commend The Cat-Tribe”",
-      "url": "https://forum.theeastpacific.com/t/passed-repeal-commend-the-cat-tribe/20221",
-      "author": "Bai_Lung",
-      "date": "2026-11-19"
     }
   ]
 }
