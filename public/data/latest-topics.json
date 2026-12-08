@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T01:34:36.712Z",
+  "updated": "2026-12-08T05:49:35.847Z",
   "source": "https://forum.theeastpacific.com/latest.rss",
   "items": [
+    {
+      "title": "Clambering Out of Retirement.",
+      "url": "https://forum.theeastpacific.com/t/clambering-out-of-retirement/20285",
+      "author": "Cappedore",
+      "date": "2026-12-08"
+    },
     {
       "title": "Welcome to the Conclave (Reboot)",
       "url": "https://forum.theeastpacific.com/t/welcome-to-the-conclave-reboot/20283",
@@ -55,12 +61,6 @@
       "url": "https://forum.theeastpacific.com/t/passed-repeal-declaration-on-hippopotamuses/20244",
       "author": "Bai_Lung",
       "date": "2026-11-27"
-    },
-    {
-      "title": "[PASSED] The Bloody Twenty-Sevenths",
-      "url": "https://forum.theeastpacific.com/t/passed-the-bloody-twenty-sevenths/20230",
-      "author": "Bai_Lung",
-      "date": "2026-11-23"
     }
   ]
 }
