@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-16T05:42:37.036Z",
+  "updated": "2026-12-16T16:22:04.340Z",
   "source": "https://forum.theeastpacific.com/latest.rss",
   "items": [
+    {
+      "title": "Reflection and Clarification on the TNP Statement",
+      "url": "https://forum.theeastpacific.com/t/reflection-and-clarification-on-the-tnp-statement/20304",
+      "author": "Dremaur",
+      "date": "2026-12-16"
+    },
     {
       "title": "[ROLL CALL] December 2026 Roll Call",
       "url": "https://forum.theeastpacific.com/t/roll-call-december-2026-roll-call/20298",
@@ -55,12 +61,6 @@
       "url": "https://forum.theeastpacific.com/t/discarded-commend-fujai/20268",
       "author": "Bai_Lung",
       "date": "2026-12-02"
-    },
-    {
-      "title": "[RECONFIRMATIONS] Arbiter Reconfirmations (December 2026)",
-      "url": "https://forum.theeastpacific.com/t/reconfirmations-arbiter-reconfirmations-december-2026/20264",
-      "author": "Ladona",
-      "date": "2026-12-01"
     }
   ]
 }
