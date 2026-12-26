@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-26T09:10:10.640Z",
+  "updated": "2026-12-26T12:39:18.811Z",
   "source": "https://forum.theeastpacific.com/latest.rss",
   "items": [
+    {
+      "title": "Welcome to the Magisterium",
+      "url": "https://forum.theeastpacific.com/t/welcome-to-the-magisterium/20322",
+      "author": "Ladona",
+      "date": "2026-12-26"
+    },
     {
       "title": "[ELECTION] Ladona 72",
       "url": "https://forum.theeastpacific.com/t/election-ladona-72/20321",
@@ -55,12 +61,6 @@
       "url": "https://forum.theeastpacific.com/t/a-epsa-act-amendment/20290",
       "author": "Nimux",
       "date": "2026-12-09"
-    },
-    {
-      "title": "Clambering Out of Retirement.",
-      "url": "https://forum.theeastpacific.com/t/clambering-out-of-retirement/20285",
-      "author": "Cappedore",
-      "date": "2026-12-08"
     }
   ]
 }
