@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-26T00:42:18.496Z",
+  "updated": "2026-12-26T05:08:02.638Z",
   "source": "https://forum.theeastpacific.com/latest.rss",
   "items": [
+    {
+      "title": "[ELECTION] Ladona 72",
+      "url": "https://forum.theeastpacific.com/t/election-ladona-72/20321",
+      "author": "Ladona",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "[ELECTION] Nominations for Provost of the 72nd Magisterium",
+      "url": "https://forum.theeastpacific.com/t/election-nominations-for-provost-of-the-72nd-magisterium/20320",
+      "author": "AC5230",
+      "date": "2026-12-26"
+    },
     {
       "title": "[PASSED] Communicable Disease Notification Act",
       "url": "https://forum.theeastpacific.com/t/passed-communicable-disease-notification-act/20312",
@@ -49,18 +61,6 @@
       "url": "https://forum.theeastpacific.com/t/clambering-out-of-retirement/20285",
       "author": "Cappedore",
       "date": "2026-12-08"
-    },
-    {
-      "title": "Welcome to the Conclave (Reboot)",
-      "url": "https://forum.theeastpacific.com/t/welcome-to-the-conclave-reboot/20283",
-      "author": "A_mean_old_man",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "[PASSED] Commend Fujai (2ND proposal)",
-      "url": "https://forum.theeastpacific.com/t/passed-commend-fujai-2nd-proposal/20281",
-      "author": "Bai_Lung",
-      "date": "2026-12-05"
     }
   ]
 }
